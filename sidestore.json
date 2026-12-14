@@ -9,6 +9,15 @@
       "bundleIdentifier": "com.formulasea.kanjido",
       "versions": [
         {
+          "version": "1.0.13",
+          "buildVersion": "13",
+          "date": "2026-12-14T11:56:18Z",
+          "localizedDescription": "SideStore kaynağı: en düşük iOS 15.0",
+          "downloadURL": "https://github.com/FormulaSea/FormulaSea-Releases-Repo/releases/download/ios-kanjido-13/Kanjido-ios-1.0.13.ipa",
+          "size": 12798214,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "1.0.12",
           "buildVersion": "12",
           "date": "2026-12-14T11:53:37Z",
@@ -38,11 +47,11 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "1.0.12",
-      "downloadURL": "https://github.com/FormulaSea/FormulaSea-Releases-Repo/releases/download/ios-kanjido-12/Kanjido-ios-1.0.12.ipa",
-      "size": 12798211,
-      "versionDate": "2026-12-14T11:53:37Z",
-      "versionDescription": "iOS: uygulama adı ASCII (SideStore geçersiz karakter hatası)"
+      "version": "1.0.13",
+      "downloadURL": "https://github.com/FormulaSea/FormulaSea-Releases-Repo/releases/download/ios-kanjido-13/Kanjido-ios-1.0.13.ipa",
+      "size": 12798214,
+      "versionDate": "2026-12-14T11:56:18Z",
+      "versionDescription": "SideStore kaynağı: en düşük iOS 15.0"
     }
   ],
   "news": []
