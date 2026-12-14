@@ -1,0 +1,40 @@
+{
+  "name": "FormulaSea",
+  "identifier": "com.formulasea.source",
+  "subtitle": "FormulaSea uygulamaları",
+  "iconURL": "https://raw.githubusercontent.com/FormulaSea/FormulaSea-Releases-Repo/main/kanjido-icon.png",
+  "tintColor": "#B4471B",
+  "apps": [
+    {
+      "bundleIdentifier": "com.formulasea.kanjido",
+      "versions": [
+        {
+          "version": "1.0.11",
+          "buildVersion": "11",
+          "date": "2026-12-14T11:42:57Z",
+          "localizedDescription": "CI: SideStore kaynağı okunurken 404 durumu düzeltildi",
+          "downloadURL": "https://github.com/FormulaSea/FormulaSea-Releases-Repo/releases/download/ios-kanjido-11/Kanjido-ios-1.0.11.ipa",
+          "size": 12798216,
+          "minOSVersion": "13.0"
+        }
+      ],
+      "name": "Kanjidō",
+      "developerName": "FormulaSea",
+      "subtitle": "JLPT N5'ten N1'e kanji: yazılış sırası, okunuş, örnek cümle",
+      "localizedDescription": "Kanjidō 漢字道 ile her gün birkaç kanji öğren: yazılış sırasını izle, parmağınla yaz, okunuşunu dinle, seviyene uygun cümlelerle pekiştir. Aralıklı tekrar (FSRS) ve başlangıç dostu testler.",
+      "iconURL": "https://raw.githubusercontent.com/FormulaSea/FormulaSea-Releases-Repo/main/kanjido-icon.png",
+      "tintColor": "#B4471B",
+      "category": "education",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.0.11",
+      "downloadURL": "https://github.com/FormulaSea/FormulaSea-Releases-Repo/releases/download/ios-kanjido-11/Kanjido-ios-1.0.11.ipa",
+      "size": 12798216,
+      "versionDate": "2026-12-14T11:42:57Z",
+      "versionDescription": "CI: SideStore kaynağı okunurken 404 durumu düzeltildi"
+    }
+  ],
+  "news": []
+}
