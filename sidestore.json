@@ -9,6 +9,15 @@
       "bundleIdentifier": "com.formulasea.kanjido",
       "versions": [
         {
+          "version": "2.0.111",
+          "buildVersion": "111",
+          "date": "2026-12-24T05:58:56Z",
+          "localizedDescription": "Kelime seviyesi modele eklendi [screens]",
+          "downloadURL": "https://github.com/FormulaSea/FormulaSea-Releases-Repo/releases/download/ios-kanjido-111/Kanjido-ios-2.0.111.ipa",
+          "size": 7088663,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "2.0.109",
           "buildVersion": "109",
           "date": "2026-12-14T22:01:52Z",
@@ -43,15 +52,6 @@
           "downloadURL": "https://github.com/FormulaSea/FormulaSea-Releases-Repo/releases/download/ios-kanjido-104/Kanjido-ios-2.0.104.ipa",
           "size": 5890332,
           "minOSVersion": "17.0"
-        },
-        {
-          "version": "2.0.103",
-          "buildVersion": "103",
-          "date": "2026-12-14T12:30:09Z",
-          "localizedDescription": "iOS: genişliğe göre düzen, demo argümanları [screens]",
-          "downloadURL": "https://github.com/FormulaSea/FormulaSea-Releases-Repo/releases/download/ios-kanjido-103/Kanjido-ios-2.0.103.ipa",
-          "size": 5890310,
-          "minOSVersion": "17.0"
         }
       ],
       "name": "Kanjido",
@@ -65,11 +65,11 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "2.0.109",
-      "downloadURL": "https://github.com/FormulaSea/FormulaSea-Releases-Repo/releases/download/ios-kanjido-109/Kanjido-ios-2.0.109.ipa",
-      "size": 7035329,
-      "versionDate": "2026-12-14T22:01:52Z",
-      "versionDescription": "Bütün seviyeler için çizgi verisi (KanjiVG, 2211 kanji); alt çubuk içeriğin üstünde yüzüyor; kartlarda paylaşılan bulanıklık geri geldi"
+      "version": "2.0.111",
+      "downloadURL": "https://github.com/FormulaSea/FormulaSea-Releases-Repo/releases/download/ios-kanjido-111/Kanjido-ios-2.0.111.ipa",
+      "size": 7088663,
+      "versionDate": "2026-12-24T05:58:56Z",
+      "versionDescription": "Kelime seviyesi modele eklendi [screens]"
     }
   ],
   "news": []
