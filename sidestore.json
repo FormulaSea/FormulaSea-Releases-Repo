@@ -9,6 +9,15 @@
       "bundleIdentifier": "com.formulasea.kanjido",
       "versions": [
         {
+          "version": "2.0.113",
+          "buildVersion": "113",
+          "date": "2026-12-25T13:51:42Z",
+          "localizedDescription": "Ana okunuşlar düzeltildi: sayılar ve yaygın kanjiler (百 ひゃく, 万 まん, 気 き…); kareler ve seslendirme [screens]",
+          "downloadURL": "https://github.com/FormulaSea/FormulaSea-Releases-Repo/releases/download/ios-kanjido-113/Kanjido-ios-2.0.113.ipa",
+          "size": 7189844,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "2.0.112",
           "buildVersion": "112",
           "date": "2026-12-25T13:21:01Z",
@@ -43,15 +52,6 @@
           "downloadURL": "https://github.com/FormulaSea/FormulaSea-Releases-Repo/releases/download/ios-kanjido-108/Kanjido-ios-2.0.108.ipa",
           "size": 6177842,
           "minOSVersion": "17.0"
-        },
-        {
-          "version": "2.0.105",
-          "buildVersion": "105",
-          "date": "2026-12-14T14:43:09Z",
-          "localizedDescription": "iOS: profil resmi, çalışma takvimi, kalem kalınlığı ve okuma hızı ayarı; daha kalın kalem, daha yavaş ses [screens]",
-          "downloadURL": "https://github.com/FormulaSea/FormulaSea-Releases-Repo/releases/download/ios-kanjido-105/Kanjido-ios-2.0.105.ipa",
-          "size": 6114311,
-          "minOSVersion": "17.0"
         }
       ],
       "name": "Kanjido",
@@ -65,11 +65,11 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "2.0.112",
-      "downloadURL": "https://github.com/FormulaSea/FormulaSea-Releases-Repo/releases/download/ios-kanjido-112/Kanjido-ios-2.0.112.ipa",
-      "size": 7188944,
-      "versionDate": "2026-12-25T13:21:01Z",
-      "versionDescription": "Dizin: kelime ve kanji arama; seviye karelerinde hiragana/romaji okunuş [screens]"
+      "version": "2.0.113",
+      "downloadURL": "https://github.com/FormulaSea/FormulaSea-Releases-Repo/releases/download/ios-kanjido-113/Kanjido-ios-2.0.113.ipa",
+      "size": 7189844,
+      "versionDate": "2026-12-25T13:51:42Z",
+      "versionDescription": "Ana okunuşlar düzeltildi: sayılar ve yaygın kanjiler (百 ひゃく, 万 まん, 気 き…); kareler ve seslendirme [screens]"
     }
   ],
   "news": []
